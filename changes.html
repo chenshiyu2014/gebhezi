@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>更新记录 · 歌盒子</title>
+<style>
+  :root { --bg:#0a0e18; --card:#141a28; --line:#26304a; --text:#e9eefb; --muted:#8d98b3; --accent:#8fb0ff; }
+  *{box-sizing:border-box}
+  body{margin:0;padding:26px 16px 60px;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.8}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:18px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+  .v{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:8px}
+  .v b{font-size:17px}
+  .v span{color:var(--muted);font-size:12px}
+  ul{margin:0;padding-left:20px}
+  li{font-size:13.5px;margin:3px 0;color:#c9d3ee}
+  a.back{float:right;font-size:13px;color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="https://chenshiyu2014.github.io/gebhezi/">← 返回下载页</a>
+  <h1>更新记录</h1>
+  <div class="sub">歌盒子 · 电脑版 / 手机版</div>
+
+  <div class="item"><div class="v"><b>1.0.43</b><span>2026-12-21</span></div><ul>
+    <li>手机版下载改为压缩包：下载后解压一次再安装，解决部分手机点下载失败的问题</li>
+    <li>手机版自动更新修复：自动下载压缩包、解压并弹出安装</li>
+    <li>手机版能正确读取云端的最新安装包地址，更新不再显示下载失败</li>
+    <li>一个订单可同时激活一台电脑 + 一部手机（同一平台 1 台），帮助页和新手指南同步改正</li>
+    <li>授权互通说明补全：可用 6 位绑定码把电脑和手机绑在一起</li>
+    <li>下载页、帮助页、新手指南的手机安装步骤统一改为：下载压缩包 → 解压 → 安装 APK</li>
+    <li>公开安装包不再附带 AI 接口密钥文件，降低被他人盗用的风险</li>
+    <li>安装包内置的手机版安装包更新到 1.0.43，不再带旧版本</li>
+    <li>后台「反馈记录可删除」功能正式进入公开安装包</li>
+    <li>修复新手教程里「一个订单只能用在一台设备」的旧说法</li>
+    <li>手机设置页「检查更新」按钮行为修正，更新提示更清楚</li>
+    <li>更新说明里的内容列表更新到本版本（之前还是旧内容）</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.42</b><span>2026-12-16</span></div><ul>
+    <li>所有页面左下角新增悬浮「← 返回」按钮，点一下回上一页；没有上一页就回首页</li>
+    <li>所有页面补上返回入口，再也不会有“出不去的页面”</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.41</b><span>2026-12-16</span></div><ul>
+    <li>新增「授权互通」一键绑定：生成 6 位绑定码，另一台设备输入就绑定（一台电脑 + 一部手机）</li>
+    <li>电脑版：激活页、续费页、设置页都加了「授权互通」入口</li>
+    <li>手机版：设置页、解锁页加了「授权互通」入口</li>
+    <li>绑定码 15 分钟有效，用一次就失效</li>
+    <li>下载页「复制下载页链接」永远复制线上地址；打开本地副本会提示</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.40</b><span>2026-12-16</span></div><ul>
+    <li>授权互通：一个订单可同时激活一台电脑 + 一部手机（同一平台只认 1 台设备）</li>
+    <li>修复电脑版激活页粘贴订单号兑换不了的问题</li>
+    <li>修复手机版激活页脚本错误（部分按钮点不动）</li>
+    <li>下载页 / 购买页 / 教程同步改为「授权互通」说明</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.39</b><span>2026-12-16</span></div><ul>
+    <li>新增「老用户续费优惠」：系统按机器码自动识别（以前买过或领过付款授权），成功兑换订单后自动加赠 10% 天数</li>
+    <li>例：30 天 → 送 3 天；1 年 → 送 37 天；永久套餐不参与</li>
+    <li>购买页、续费页、激活页都显示老用户优惠说明</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.38</b><span>2026-12-16</span></div><ul>
+    <li>购买页补上「永久 ¥199」套餐</li>
+    <li>购买页爱发电链接统一为 afdian.com（带优惠码）</li>
+    <li>购买页加「← 返回歌盒子」</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.37</b><span>2026-12-16</span></div><ul>
+    <li>激活页新增「← 返回歌盒子」，不再被困在激活页</li>
+    <li>修复激活页套餐重复显示（1个月/3个月/1年各出现两次），现在 6 个套餐各一次</li>
+    <li>手机版激活页补上「3个月 ¥49.9」「永久 ¥199」两个套餐</li>
+    <li>手机版解锁页补上「永久 ¥199」</li>
+    <li>修复手机版「续费」按钮跳错页面（原来点开是 Not found）</li>
+    <li>修复手机版到期提示里的续费链接</li>
+    <li>修复手机版解锁页旧域名 ifdian.net → afdian.com</li>
+    <li>统一文案：把「卡密」改成「注册码 / 订单号」</li>
+    <li>检查全部页面内部链接和按钮引用，无失效</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.36</b><span>2026-12-16</span></div><ul><li>管理面板重新分组：我的授权 / 运营·用户 / 系统设置 / 还原</li><li>公告、封禁、消息、统计、反馈等卖家功能加上机器码锁，仅作者本机可用</li><li>普通用户看不到运营入口，也打不开对应页面</li></ul></div>
+
+  <div class="item"><div class="v"><b>1.0.35</b><span>2026-12-16</span></div><ul><li>修复：本机打开 /i、/help 地址显示 found / Not found 的问题，统一跳转到正确页面</li><li>修复：未知地址不再显示 Not found，自动回首页</li><li>下载页同步更新到 1.0.35</li></ul></div>
+
+  <div class="item"><div class="v"><b>1.0.34</b><span>2026-12-16</span></div><ul>
+    <li>新增公告系统：普通公告（顶部横幅）、重要通知（弹窗）、强制公告（必须点「我已知悉」才能继续用）</li>
+    <li>后台新增「公告管理」：可设置类型、平台、生效时间、只弹一次/每次弹、上下线、查看已读设备数</li>
+    <li>后台新增「消息中心」：能看到用户的回复并直接回复</li>
+    <li>封禁名单里每台设备都能直接发消息</li>
+    <li>用户端：收到作者消息后可在横幅里直接回复；封禁页也能看到消息并回复</li>
+    <li>消息、公告自动刷新（打开着就能收到新消息）</li>
+    <li>后台统计页、消息中心自动刷新</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.33</b><span>2026-12-16</span></div><ul>
+    <li>站内消息支持双向：作者发设备、设备回作者</li>
+    <li>新增后台「消息中心」</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.32</b><span>2026-12-16</span></div><ul>
+    <li>后台「封禁名单」可查看被封设备并直接发消息</li>
+    <li>用户端增加「来自作者的消息」横幅</li>
+    <li>被封禁页面可显示作者消息</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.31</b><span>2026-12-16</span></div><ul>
+    <li>手机版支持导出 FLAC（含批量）</li>
+    <li>新增使用统计：电脑版 / 手机版分开统计打开设备数</li>
+    <li>后台新增「使用统计」页面</li>
+  </ul></div>
+
+  <div class="item"><div class="v"><b>1.0.30</b><span>2026-12-15</span></div><ul>
+    <li>价格页补上永久授权 ¥199</li>
+    <li>激活 / 充值页文案改为「订单号 / 授权码」</li>
+  </ul></div>
+</div>
+<script src="backbtn.js"></script>
+</body>
+</html>
