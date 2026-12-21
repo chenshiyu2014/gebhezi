@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>歌盒子 · 完整使用说明</title>
+<style>
+  :root {
+    --bg: #0b0e16;
+    --card: #151a2b;
+    --line: #232a40;
+    --text: #e6ebff;
+    --muted: #97a3c4;
+    --accent: #8fb0ff;
+    --ok: #3ddc97;
+    --warn: #ffcf8b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px 16px 60px;
+    background: radial-gradient(1200px 600px at 50% -200px, #1b2444 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.85;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: 1px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 26px; }
+  h2 {
+    font-size: 21px; margin: 34px 0 12px; padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  h3 { font-size: 16px; margin: 20px 0 8px; color: var(--accent); }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 18px 20px; margin: 14px 0;
+  }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  code {
+    background: #0f1422; border: 1px solid var(--line);
+    padding: 1px 6px; border-radius: 6px; font-size: 13px; color: #b9c8ff;
+    word-break: break-all;
+  }
+  .tip { border-left: 3px solid var(--ok); background: #10241c; padding: 10px 14px; border-radius: 8px; margin: 12px 0; font-size: 14px; }
+  .warn { border-left: 3px solid var(--warn); background: #2a2213; padding: 10px 14px; border-radius: 8px; margin: 12px 0; font-size: 14px; }
+  .bad { border-left: 3px solid #ff8a8a; background: #2a1416; padding: 10px 14px; border-radius: 8px; margin: 12px 0; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 9px 12px; text-align: left; }
+  th { background: #1a2135; color: var(--accent); font-weight: 600; }
+  .k { color: var(--accent); font-weight: 600; }
+  .foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div style="text-align:right;margin-bottom:-6px"><a href="https://chenshiyu2014.github.io/gebhezi/" style="color:#8fb0ff;font-size:13px;text-decoration:none">← 返回下载页</a></div>
+
+  <h1>歌盒子 · 完整使用说明</h1>
+  <div class="sub">电脑版 + 手机版 · 下载、转换、激活、常见问题，都在这一页</div>
+
+  <div class="card">
+    <b>一句话流程：</b>下载安装 → 拖歌进去 → 点转换 → 填订单号开通 → 导出到 U 盘 / 手机。
+  </div>
+
+  <h2>一、下载</h2>
+  <div class="card">
+    <p>电脑版和手机版都在同一个页面：</p>
+    <p><code>https://chenshiyu2014.github.io/gebhezi/</code></p>
+    <ul>
+      <li><b>电脑版</b>：Windows 10 / 11，双击安装包，一路下一步</li>
+      <li><b>手机版</b>：点「下载手机版」，会下载 <code>歌盒子-手机版.zip</code>；在文件管理里解压后，点里面的 APK 安装（详细步骤看下面「手机版怎么用」）</li>
+    </ul>
+    <div class="warn">微信里点下载会被拦，点右上角 <b>···</b> → <b>在浏览器打开</b>，再点下载。</div>
+  </div>
+
+  <h2>二、电脑版怎么用</h2>
+
+  <h3>1. 安装</h3>
+  <ol>
+    <li>双击 <code>歌盒子-Setup.exe</code></li>
+    <li>如果弹出「Windows 已保护你的电脑」→ 点「更多信息」→「仍要运行」</li>
+    <li>如果杀毒软件报毒 → 加入信任 / 恢复，这是打包程序的常见误报</li>
+    <li>装完桌面会有图标，双击打开</li>
+  </ol>
+
+  <h3>2. 导入歌曲</h3>
+  <ul>
+    <li>把歌文件直接拖进窗口中间的框</li>
+    <li>也可以点「选择文件」或整个文件夹拖进去（支持多选）</li>
+    <li>支持：网易云 <code>.ncm</code>、QQ音乐 <code>.qmc / .mflac / .mgg</code>、酷狗 <code>.kgm / .kgma / .vpr / .kgg</code></li>
+    <li>普通音频也能处理：<code>.mp3 .flac .ogg .m4a .wav</code></li>
+  </ul>
+
+  <h3>3. 转换</h3>
+  <ol>
+    <li>选输出格式：一般选 <b>MP3</b>（哪都能放）；要音质选 <b>WAV</b></li>
+    <li>点「开始转换」，等进度条走完</li>
+    <li>完成后点「打开文件夹」就能看到文件</li>
+  </ol>
+
+  <h3>4. 开通会员</h3>
+  <ol>
+    <li>在第 4 步的「注册码 / 订单号」框里粘贴<b>注册码</b>，或者直接粘贴<b>爱发电订单号</b></li>
+    <li>点「兑换」→ 显示到期时间就成功了</li>
+  </ol>
+  <div class="tip">订单号在：爱发电 → 我的 → 我的订单 → 点进去复制那串长数字。</div>
+
+  <h3>5. 导出到 U 盘</h3>
+  <ul>
+    <li>软件里有「导出到 U 盘」功能，插上 U 盘直接选盘符</li>
+    <li>也可以手动把转换后的文件拖进 U 盘</li>
+  </ul>
+
+  <h2>三、手机版怎么用</h2>
+
+  <h3>1. 安装</h3>
+  <ol>
+    <li>浏览器打开下载页，点「下载手机版」→ 下载 <code>歌盒子-手机版.zip</code></li>
+    <li>在「文件管理 → 下载」里找到它，点一下解压</li>
+    <li>解压后点里面的 <code>歌盒子-1.0.43.apk</code> 安装</li>
+    <li>提示「未知来源」→ 选「允许」</li>
+  </ol>
+  <div class="ok">✅ 手机版 1.0.30 起也<b>支持导出 FLAC</b>（单首、批量都行）。老版本请到下载页更新手机版；电脑版照旧支持 MP3 / FLAC / WAV。</div>
+
+  <h3>2. 导入歌曲</h3>
+  <ul>
+    <li>点中间的框 → 从手机文件夹里选歌（可多选）</li>
+    <li>网易云 / QQ音乐下载的歌一般在 <code>Download</code> 或各自 app 的文件夹里</li>
+    <li>微信里收到的歌：先「保存到手机」，再从文件夹选</li>
+  </ul>
+
+  <h3>3. 转换 + 保存</h3>
+  <ol>
+    <li>选好歌 → 点「开始转换」</li>
+    <li>转换完点「保存到手机」</li>
+    <li>文件存在 <b>文件管理 → 下载 → 歌盒子</b> 文件夹</li>
+  </ol>
+  <div class="tip">免费版可以先用 3 首试试效果，觉得好再开通。</div>
+
+  <h3>4. 开通会员</h3>
+  <ol>
+    <li>点右上角 <b>⚙</b> → <b>续费</b></li>
+    <li>把<b>注册码</b>或<b>爱发电订单号</b>粘进框里</li>
+    <li>点「兑换」→ 显示到期时间就成功了</li>
+  </ol>
+  <div class="tip">手机版会自动检查更新，有新版本会提示，点一下自动下载压缩包、解压并弹出安装。如果提示失败，到下载页手动下载 ZIP 解压安装一次即可。</div>
+
+  <h3>5. 发到微信</h3>
+  <div class="warn">
+    不要用「分享到微信」发音乐文件，微信会提示「该内容当前无法播放」。<br />
+    正确做法：<b>在微信聊天窗口 → + → 文件 → 选那首歌 → 发送</b>，对方点开就能播。
+  </div>
+
+  <h2>四、注意事项（重要）</h2>
+  <table>
+    <tr><th>项目</th><th>说明</th></tr>
+    <tr><td>一个授权</td><td>可同时激活 <b>1 台电脑 + 1 部手机</b>（同一平台只认 1 台设备）</td></tr>
+    <tr><td>换设备</td><td>同一平台换设备需要重新购买或联系我处理；电脑和手机之间可以用「授权互通」里的绑定码绑定（6 位，15 分钟内有效）</td></tr>
+    <tr><td>有效期</td><td>从<b>激活那一刻</b>开始算，不是从购买时间算</td></tr>
+    <tr><td>重装系统</td><td>同一台电脑重装后机器码可能变，需要联系我重新发一个码</td></tr>
+    <tr><td>清缓存</td><td>手机清数据也不会丢授权（已存在本机）</td></tr>
+    <tr><td>文件安全</td><td>全程在你本机处理，<b>不上传任何歌曲</b>，也不需要联网转换</td></tr>
+    <tr><td>使用范围</td><td>只处理你自己有权使用的音乐，不要传播别人付费内容</td></tr>
+  </table>
+
+  <h2>五、常见问题</h2>
+
+  <h3>转换失败 / 提示格式不支持</h3>
+  <ul>
+    <li>确认文件没损坏（用播放器能放一遍试试）</li>
+    <li>QQ音乐新版 <code>.mflac</code> 加密有变化，旧文件能转、新文件可能不行</li>
+    <li>VIP 专享且未下载完整的文件会失败，重新下一遍</li>
+  </ul>
+
+  <h3>杀毒报毒</h3>
+  <div class="warn">安装包是自解压程序，容易被误报。加信任或恢复到「无病毒」即可，不影响使用。</div>
+
+  <h3>手机版界面很大 / 很小</h3>
+  <div class="tip">用最新版就正常了，新版不跟着系统字体放大，不管手机字体调多大都是正常比例。</div>
+
+  <h3>手机版更新失败 / 提示「解析包错误」</h3>
+  <ul>
+    <li>1.0.42 及更早的手机版点了自动更新可能失败，请到下载页手动下载 ZIP，解压后安装一次最新版</li>
+    <li>下载的是 ZIP 压缩包，要先解压，再点里面的 APK 安装</li>
+    <li>装好后以后有新版本就会自动下载并弹出安装</li>
+  </ul>
+
+  <h3>提示「注册码是给别的设备」</h3>
+  <p>说明这个码绑的是另一台设备。一个订单可同时用在一台电脑 + 一部手机上（同一平台只认 1 台）；电脑和手机要互通，请在「授权互通」里生成绑定码，不要重复兑换订单。还不清楚就联系我处理。</p>
+
+  <h3>订单号兑换失败</h3>
+  <ul>
+    <li>订单号要完整复制（一长串数字，别少位）</li>
+    <li>付款后等 1 分钟再试</li>
+    <li>还不行就私信我，我手动开通</li>
+  </ul>
+
+  <h3>U 盘 / 车载放不出来</h3>
+  <ul>
+    <li>车载老设备只认 <b>MP3</b>，不认 WAV/FLAC</li>
+    <li>U 盘格式要是 FAT32，NTFS 有些车机不认</li>
+    <li>文件名避免特殊符号，改成英文或纯中文</li>
+  </ul>
+
+  <h2>六、联系我</h2>
+  <div class="card">
+    <p>微信：<b>csy14776213695</b></p>
+    <p>任何问题直接说，别客气。功能建议也可以提。</p>
+  </div>
+
+  <div class="foot">
+    歌盒子 · 音乐格式转换器 · 本说明适用于 1.0.10 及以上版本
+  </div>
+</div>
+
+<div style="max-width:820px;margin:24px auto 0;padding:16px 20px;border-radius:14px;background:linear-gradient(90deg,#2a2350,#1d2b46);border:1px solid #4a5a8a;color:#e6ebff;font-family:-apple-system,'Microsoft YaHei';">
+  <div style="font-size:15px;font-weight:700;margin-bottom:8px">🎁 现在有 9 折优惠</div>
+  <div style="font-size:13px;line-height:1.8;opacity:.9">
+    下单时填优惠码 <b style="color:#ffd18a">f156c</b>，所有档位通用。<br />
+    也可以直接点这个链接，自动带上折扣：<br />
+    <a href="https://afdian.com/a/musicconv2026/plan?affiliate_code=f156c" style="color:#9fb4ff;word-break:break-all">https://afdian.com/a/musicconv2026/plan?affiliate_code=f156c</a>
+  </div>
+</div>
+<script src="backbtn.js"></script>
+</body>
+</html>
