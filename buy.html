@@ -101,7 +101,7 @@
   <div class="plans" id="plans"></div>
 
   <div class="pay" id="payBox">
-    <div class="qr">
+    <div class="qr" id="qrCol">
       <div class="paytabs">
         <button class="paytab active" data-pay="wechat" id="tabWechat">微信</button>
         <button class="paytab" data-pay="alipay" id="tabAlipay">支付宝</button>
@@ -118,6 +118,9 @@
         <li>复制下面的机器码，加卖家微信 <b>csy14776213695</b>，把机器码和付款截图发给卖家</li>
         <li>收到注册码后，回到激活页粘贴</li>
       </ol>
+      <div class="mid" id="linkRow" style="display:none">
+        <button id="goLink" style="flex:1;padding:11px;border:0;border-radius:10px;background:linear-gradient(90deg,#2ea44f,#1f8f43);color:#fff;font-size:15px;font-weight:700;cursor:pointer">去平台付款</button>
+      </div>
       <div class="mid">
         <code id="mid">读取中…</code>
         <button id="copy">复制</button>
@@ -141,6 +144,19 @@
   <a class="go-activate" href="index.html">返回下载页，安装后在软件里激活 →</a>
 </div>
 <script>
+  // ====== 收款渠道配置（以后换渠道只改这里，不用动下面逻辑）======
+  // mode: "qrcode" = 页面展示收款码（默认现状）；"link" = 套餐按钮跳转平台商品链接
+  // 走平台：把每档商品链接填进 links（顺序与 PLANS 一致），再把 mode 改成 "link"
+  // 用分档独立码图：把图片放进目录，填进 qrWechat / qrAlipay（留空则回退默认码）
+  const PAY_CONFIG = {
+    mode: "qrcode",
+    links: ["", "", "", "", "", ""],
+    qrWechat: ["", "", "", "", "", ""],
+    qrAlipay: ["", "", "", "", "", ""],
+    defaultWechat: "pay-wechat.png",
+    defaultAlipay: "pay-alipay.png"
+  };
+
   const PLANS = [
     { name: "3 天体验", price: 1.9, days: 3, per: "尝鲜", tag: "体验" },
     { name: "7 天", price: 6.9, oldPrice: 9.9, days: 7, per: "约 ¥0.99/天" },
@@ -167,6 +183,11 @@
     const qi = Number(planQuery);
     if (qi >= 0 && qi < PLANS.length) selected = qi;
   }
+  function currentQR(kind) {
+    const arr = kind === "wechat" ? PAY_CONFIG.qrWechat : PAY_CONFIG.qrAlipay;
+    return arr[selected] || (kind === "wechat" ? PAY_CONFIG.defaultWechat : PAY_CONFIG.defaultAlipay);
+  }
+
   function render() {
     const p = PLANS[selected];
     document.querySelectorAll(".plan").forEach(function (el) {
@@ -176,6 +197,14 @@
     document.getElementById("payTitle").textContent = p.name;
     document.getElementById("payAmount").textContent = "¥" + p.price;
     document.getElementById("payAmount2").textContent = "¥" + p.price;
+
+    const useLink = PAY_CONFIG.mode === "link" && PAY_CONFIG.links[selected];
+    document.getElementById("qrCol").style.display = useLink ? "none" : "";
+    document.getElementById("linkRow").style.display = useLink ? "flex" : "none";
+    document.getElementById("goLink").onclick = function () {
+      if (PAY_CONFIG.links[selected]) window.open(PAY_CONFIG.links[selected], "_blank");
+    };
+    if (!useLink) showPay(currentPay);
   }
 
   plansEl.addEventListener("click", function (e) {
@@ -185,13 +214,12 @@
     render();
   });
 
-  const QR = { wechat: "pay-wechat.png", alipay: "pay-alipay.png" };
   let currentPay = "wechat";
   const imgEl = document.getElementById("payImg");
 
   function showPay(kind) {
     currentPay = kind;
-    imgEl.src = QR[kind] + "?v=" + Date.now();
+    imgEl.src = currentQR(kind) + "?v=" + Date.now();
     document.getElementById("tabWechat").classList.toggle("active", kind === "wechat");
     document.getElementById("tabAlipay").classList.toggle("active", kind === "alipay");
   }
@@ -217,7 +245,7 @@
         if (!ot.disabled) showPay(other);
       }
     };
-    probe.src = QR[k];
+    probe.src = currentQR(k);
   });
   document.querySelectorAll(".paytab").forEach(function (b) {
     b.addEventListener("click", function () { if (!b.disabled) showPay(b.dataset.pay); });
