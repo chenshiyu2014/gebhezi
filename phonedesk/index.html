@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>PhoneDesk · 下载</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;padding:26px 16px 60px;font-family:-apple-system,"Microsoft YaHei",sans-serif;color:#0f1c33;
+    background:radial-gradient(900px 520px at 8% -12%,rgba(86,155,255,.30),transparent 60%),radial-gradient(760px 480px at 100% 0%,rgba(131,190,255,.26),transparent 58%),#f2f7ff;min-height:100vh}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:-.4px}
+  .sub{color:#5f6f86;font-size:14px;line-height:1.8;margin:0 0 20px}
+  .hero{display:flex;gap:18px;align-items:stretch;flex-wrap:wrap;margin-bottom:22px}
+  .hero .card{flex:1 1 420px;padding:18px}
+  .card{background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(255,255,255,.46) 55%,rgba(236,246,255,.56));
+    -webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);
+    border:1px solid rgba(255,255,255,.82);border-radius:22px;box-shadow:0 18px 48px rgba(30,70,140,.13),inset 0 1px 0 rgba(255,255,255,.98);padding:18px}
+  .card h2{margin:0 0 6px;font-size:20px}
+  .card p{color:#5f6f86;font-size:13px;line-height:1.75;margin:6px 0}
+  .cover{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 24px rgba(20,50,110,.16);margin-bottom:14px;background:#0a1730}
+  .mobile-cover{max-height:460px;width:auto;max-width:100%;display:block;margin:0 auto 14px}
+  .btn{display:block;text-align:center;text-decoration:none;padding:14px 18px;border-radius:14px;font-weight:800;color:#fff;
+    background:linear-gradient(135deg,#4d91ff,#1d5ce8);box-shadow:0 10px 26px rgba(35,103,244,.32),inset 0 1px 0 rgba(255,255,255,.42);margin-top:12px;font-size:15px}
+  .btn.secondary{background:linear-gradient(135deg,#233c6b,#0c1830);box-shadow:0 10px 26px rgba(10,24,48,.3)}
+  .note{font-size:12.5px;color:#6b7b94;line-height:1.8;margin:10px 0 0}
+  .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);font-size:12px;color:#33486c;margin:0 6px 6px 0}
+  .foot{font-size:12px;color:#8594a8;text-align:center;margin-top:26px;line-height:1.8}
+  a{color:#1d5ce8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>PhoneDesk</h1>
+  <p class="sub">手机 ⇄ 电脑双向远程控制。手机 App 扫一扫就能连电脑；电脑也能控制安卓手机。<br>当前不提供官方公网中转：请在同一 Wi-Fi 下使用，或自行配置中转服务器。下面直接选你的版本下载。</p>
+
+  <div class="hero">
+    <div class="card">
+      <h2>💻 电脑版</h2>
+      <p>Windows 10 / 11 · 托盘常驻 · 开机自启</p>
+      <img class="cover" src="https://music-upd-2026-1550356512.cos.ap-guangzhou.myqcloud.com/phonedesk/covers/pc.png" alt="PhoneDesk 电脑版">
+      <div>
+        <span class="pill">扫码直连</span><span class="pill">文件互传</span><span class="pill">多屏/隐私屏</span><span class="pill">远程打印</span><span class="pill">远程摄像头</span><span class="pill">手柄映射</span><span class="pill">远程终端</span><span class="pill">液态玻璃 UI</span>
+      </div>
+      <a class="btn" href="https://music-upd-2026-1550356512.cos.ap-guangzhou.myqcloud.com/phonedesk/PhoneDesk-Setup-0.9.9.exe">下载电脑版安装包（0.9.9）</a>
+      <p class="note">0.9.9 断网时暂停重试，恢复联网后自动尝试重连并显示次数。内嵌 Android 0.9.9。高帧率效果取决于机型，不承诺 60/120 帧。</p>
+    </div>
+
+    <div class="card">
+      <h2>📱 手机版（安卓 0.9.9）</h2>
+      <p>网络恢复后自动重试画面连接。安卓 7.0 以上。苹果 / 平板用不了。</p>
+      <img class="cover mobile-cover" src="https://music-upd-2026-1550356512.cos.ap-guangzhou.myqcloud.com/phonedesk/covers/mobile.png" alt="PhoneDesk 手机版">
+      <a class="btn" href="https://music-upd-2026-1550356512.cos.ap-guangzhou.myqcloud.com/phonedesk/latest.zip">下载安卓版（ZIP）</a>
+      <p class="note">⚠️ 下载后是一个 ZIP：请先解压，再点里面的 APK 安装。旧版可以直接覆盖安装。</p>
+      <p class="note">打开 App 点「扫一扫连接电脑」，扫电脑上的二维码即可自动连接，不用手输地址和密码。</p>
+      <p class="note">手机端帧率取决于机型，不承诺 60/120；高帧率视频可在电脑仪表盘关闭。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>版本与收费</h2>
+    <p><b>免费版</b>：可以正常控制电脑，画质上限 30 帧。</p>
+    <p><b>高级版</b>：解锁高帧率模式（优化中；手机端帧率取决于机型，不承诺 60/120）、远程终端、电源控制。<br>
+    新用户 ¥49.9 / 年；歌盒子正式套餐老用户免费开通（3 天 / 7 天体验不免费）。</p>
+    <p>高级版说明见爱发电：<a href="https://afdian.com/item/b3ed5008f91e11f1bcb3525400c8052f">手机⇄电脑互控</a></p>
+    <p><b>公网中转</b>：官方公网中转暂未开通；当前请在同一 Wi-Fi 下使用，或自行配置中转服务器。官方公网等服务器准备好后再开放。</p>
+  </div>
+
+  <p class="foot">PhoneDesk · 一只宇宇宇的小工具铺<br>文件只从腾讯云 COS 下载；如果手机里打不开 ZIP，换一个浏览器再试。</p>
+</div>
+</body>
+</html>
